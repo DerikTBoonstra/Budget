@@ -39,7 +39,7 @@ ui <- fluidPage(
   fluidRow(
     column(3,
            wellPanel(
-             numericInput("gross", "Annual Gross Income", value = 82500, min = 0, step = 500),
+             numericInput("gross", "Annual Gross Income", value = 90000, min = 0, step = 500),
              numericInput("insurance", "Monthly Insurance", value = 100, min = 0, step = 10)
            )
     ),
